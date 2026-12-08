@@ -1,0 +1,29 @@
+[
+  {
+    "id": 1,
+    "inventory_number": "АК-001",
+    "name": "3D-принтер",
+    "equipment_type": "принтер",
+    "department": "Аэроквантум",
+    "production_year": 2022,
+    "status": "repair"
+  },
+  {
+    "id": 2,
+    "inventory_number": "АК-002",
+    "name": "Фрезерный станок",
+    "equipment_type": "станок",
+    "department": "Аэроквантум",
+    "production_year": 2023,
+    "status": "broken"
+  },
+  {
+    "id": 3,
+    "inventory_number": "АК-003",
+    "name": "Паяльная станция",
+    "equipment_type": "станция",
+    "department": "Аэроквантум",
+    "production_year": 2024,
+    "status": "working"
+  }
+]

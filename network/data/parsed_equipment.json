@@ -1,0 +1,17 @@
+[
+  {
+    "inventory_number": "АК-001",
+    "name": "3D-принтер",
+    "status": "repair"
+  },
+  {
+    "inventory_number": "АК-002",
+    "name": "Фрезерный станок",
+    "status": "broken"
+  },
+  {
+    "inventory_number": "АК-003",
+    "name": "Паяльная станция",
+    "status": "working"
+  }
+]

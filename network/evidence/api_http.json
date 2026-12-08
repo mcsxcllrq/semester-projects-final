@@ -1,0 +1,53 @@
+[
+  [
+    201,
+    {
+      "id": 1,
+      "equipment_id": 2,
+      "description": "Проверка нагрева",
+      "priority": "high",
+      "sent": 0
+    }
+  ],
+  [
+    200,
+    {
+      "id": 1,
+      "equipment_id": 2,
+      "description": "Проверка нагрева",
+      "priority": "high",
+      "sent": 0
+    }
+  ],
+  [
+    422,
+    {
+      "detail": [
+        {
+          "type": "value_error",
+          "loc": [
+            "body",
+            "description"
+          ],
+          "msg": "Value error, Введите описание",
+          "input": "",
+          "ctx": {
+            "error": {}
+          }
+        },
+        {
+          "type": "literal_error",
+          "loc": [
+            "body",
+            "priority"
+          ],
+          "msg": "Input should be 'low', 'medium', 'high' or 'critical'",
+          "input": "urgent",
+          "ctx": {
+            "expected": "'low', 'medium', 'high' or 'critical'"
+          }
+        }
+      ]
+    }
+  ]
+]
